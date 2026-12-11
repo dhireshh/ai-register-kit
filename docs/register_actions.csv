@@ -1,0 +1,24 @@
+# Fictional company. Synthetic data.
+# Register actions as at 2026-12-01. One row per register entry, most urgent first.
+# Contains staff names: for the register administrator only. Not for board packs.
+id,tool,owner_team,business_owner,tier,status,next_review,days_overdue,next_action,approver
+AR-13,Roster planner,Customer service,Toby Rimuview,High,Approval pending,,,In use without approval: get approval (see approver column) or stop using it,Privacy officer checks first; leadership team approves before purchase.
+AR-18,Free ChatGPT accounts,Customer service,Quinn Glenholm,High,Approval pending,,,In use without approval: get approval (see approver column) or stop using it,Privacy officer checks first; leadership team approves before purchase.
+AR-16,AI features in Canva,Marketing,Isla Wildwood,Medium,Review overdue,2026-08-10,113,Review overdue by 113 days: complete the review now,Finance manager approves the cost; privacy officer checks data use.
+AR-12,Customer service chatbot,Customer service,Dana Birchfield,High,Review overdue,2026-08-15,108,Review overdue by 108 days: complete the review now,Privacy officer checks first; leadership team approves before purchase.
+AR-06,Rovo,Website and app,Zoe Thornbury,Medium,Review overdue,2026-09-02,90,Review overdue by 90 days: complete the review now,Finance manager approves the cost; privacy officer checks data use.
+AR-08,Product description writer,Marketing,Nina Carrow,Medium,Review overdue,2026-10-20,42,Review overdue by 42 days: complete the review now,Finance manager approves the cost; privacy officer checks data use.
+AR-15,AI features in Xero,Finance and HR,Dana Fernleigh,High,Up to date,2026-12-20,,Review due 20 December 2026,Privacy officer checks first; leadership team approves before purchase.
+AR-09,Invoice matching script,Finance and HR,Dana Yarrow,High,Up to date,2027-01-01,,Review due 1 January 2027,Privacy officer checks first; leadership team approves before purchase.
+AR-19,AI CV screening in recruitment software,Finance and HR,Yasmin Fernleigh,High,Up to date,2027-01-10,,Review due 10 January 2027,Privacy officer checks first; leadership team approves before purchase.
+AR-14,Email triage helper,Customer service,Nina Dunmore,Medium,Up to date,2027-01-20,,Review due 20 January 2027,Finance manager approves the cost; privacy officer checks data use.
+AR-17,AI features in Shopify,Website and app,Jonah Northcote,Medium,Up to date,2027-02-01,,Review due 1 February 2027,Finance manager approves the cost; privacy officer checks data use.
+AR-04,Kiro,Website and app,Cody Totara,Low,Up to date,2027-02-02,,Review due 2 February 2027,Team manager approves.
+AR-01,Microsoft 365 Copilot,Finance and HR,Violet Underhill,Medium,Up to date,2027-02-14,,Review due 14 February 2027,Finance manager approves the cost; privacy officer checks data use.
+AR-20,Grammarly free version,Marketing,Fern Yarrow,Low,Up to date,2027-03-01,,Review due 1 March 2027,Team manager approves.
+AR-02,GitHub Copilot,Website and app,Grace Mossgiel,Low,Up to date,2027-03-10,,Review due 10 March 2027,Team manager approves.
+AR-11,App review summariser,Website and app,Anika Eastgate,Medium,Up to date,2027-03-15,,Review due 15 March 2027,Finance manager approves the cost; privacy officer checks data use.
+AR-05,Codex,Website and app,Cody Totara,Low,Up to date,2027-04-15,,Review due 15 April 2027,Team manager approves.
+AR-03,Cursor,Website and app,Grace Mossgiel,Low,Up to date,2027-05-04,,Review due 4 May 2027,Team manager approves.
+AR-07,Finance forecasting script,Finance and HR,Ivy Yarrow,Low,Up to date,2027-06-30,,Review due 30 June 2027,Team manager approves.
+AR-10,SEO page checker,Marketing,Pippa Totara,Low,Up to date,2027-07-01,,Review due 1 July 2027,Team manager approves.

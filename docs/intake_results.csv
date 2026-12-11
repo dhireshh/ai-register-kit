@@ -1,0 +1,6 @@
+# Fictional company. Synthetic data.
+# Sample intake requests with their tier, approval route and duplicate check.
+request_id,submitted_on,tool_name,vendor,owner_team,cost_nzd_month,tier,tier_reasons,approval_route,review_every_months,duplicate_flag,duplicate_of,duplicate_reasons
+NR-01,2026-11-24,Gamma,Gamma,Marketing,34,Low,no personal information and staff use only,Team manager approves.,12,No,,
+NR-02,2026-11-26,Absence insights,Kereru Workforce Analytics (fictional vendor),Warehouse and dispatch,450,High,data includes something from the sensitive list; makes or informs decisions about people; personal information stored offshore by a vendor that may train on it,Privacy officer checks first; leadership team approves before purchase.,3,No,,
+NR-03,2026-11-28,Claude for product copy,Anthropic,Marketing,60,Medium,customers see the output,Finance manager approves the cost; privacy officer checks data use.,6,Yes,"AR-08, AR-09, AR-11, AR-07, AR-10","AR-08 Product description writer: similar purpose (50% of key words shared), same vendor | AR-09 Invoice matching script: same vendor | AR-11 App review summariser: same vendor | AR-07 Finance forecasting script: same vendor | AR-10 SEO page checker: same vendor"

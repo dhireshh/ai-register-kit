@@ -1,0 +1,116 @@
+# The single source for the AI tool intake form.
+# The register columns, the tiering rules and the setup guides all read from this file.
+# id is the column name in data/register.csv; column is the short name used in SharePoint and Jira.
+# Fictional company. Synthetic data.
+
+form_title: New AI tool request
+form_intro: >
+  Use this form before your team starts using any AI tool, including free tools and AI
+  features switched on inside software we already pay for. It takes about five minutes.
+  Not sure what counts as personal information? See
+  "What counts as personal information at Ashby Garden Supplies".
+personal_information_page: docs/personal-information.md
+
+questions:
+  - id: tool_name
+    column: Tool name
+    text: What is the AI tool called?
+    type: text
+    required: true
+    help: The product name, for example "Canva Magic Studio" or "Customer service chatbot".
+
+  - id: vendor
+    column: Vendor
+    text: Which company provides it?
+    type: text
+    required: true
+
+  - id: purpose
+    column: Purpose
+    text: What will it do for your team?
+    type: long_text
+    required: true
+    help: One or two sentences on the job it does.
+
+  - id: owner_team
+    column: Owner team
+    text: Which team will own it?
+    type: choice
+    required: true
+    options:
+      - Customer service
+      - Finance and HR
+      - Marketing
+      - Warehouse and dispatch
+      - Website and app
+
+  - id: business_owner
+    column: Business owner
+    text: Who is the business owner?
+    type: text
+    required: true
+    help: The person who answers for how the tool is used and keeps its review up to date.
+
+  - id: cost_nzd_month
+    column: Cost NZD a month
+    text: What will it cost each month, in NZ dollars?
+    type: number
+    required: true
+    help: Enter 0 if it is free or included in software we already pay for.
+
+  - id: data_in
+    column: Data in
+    text: What data will go into it?
+    type: long_text
+    required: true
+    help: For example product lists, customer emails, staff rosters, supplier invoices.
+
+  - id: personal_info
+    column: Personal information
+    text: Does that data include personal information?
+    type: choice
+    required: true
+    options: ["Yes", "No", "Not sure"]
+    help: Information about a person who could be identified. "Not sure" is treated as Yes.
+
+  - id: sensitive_info
+    column: Sensitive information
+    text: Does it include anything from the sensitive list?
+    type: choice
+    required: true
+    options: ["Yes", "No", "Not sure"]
+    help: >
+      Health and injury records (ACC claims, sick leave reasons), bank or card details,
+      IRD numbers, disciplinary records, ethnicity, union membership, or anything about a
+      customer or staff member under 16. "Not sure" is treated as Yes.
+
+  - id: output_audience
+    column: Output audience
+    text: Who sees what the tool produces?
+    type: choice
+    required: true
+    options: [Staff only, Customers or the public]
+
+  - id: decisions_about_people
+    column: Decisions about people
+    text: Does it make or inform decisions about people?
+    type: choice
+    required: true
+    options: ["Yes", "No"]
+    help: For example hiring, rosters, pay, refunds, credit or complaints about a person.
+
+  - id: vendor_data_location
+    column: Vendor data location
+    text: Where does the vendor store the data?
+    type: choice
+    required: true
+    options: [New Zealand, Australia, United States, Other overseas, Not sure]
+    help: Anything other than New Zealand counts as offshore. "Not sure" is treated as offshore.
+
+  - id: vendor_trains
+    column: Vendor trains on data
+    text: Does the vendor train its AI on customer data?
+    type: choice
+    required: true
+    options: ["Yes", "No", "Not sure"]
+    help: Check the vendor's terms or settings. "Not sure" is treated as Yes.

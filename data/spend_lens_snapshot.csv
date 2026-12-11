@@ -1,0 +1,15 @@
+ref,name,kind,vendor,owned_in_build1,month,usage_usd,usd_to_nzd
+apikey_01AGS7Q9FIN,Finance forecasting script,API key,anthropic,Yes,2026-11,1201.72,1.7
+apikey_01AGS3M2MKT,Product description writer,API key,anthropic,Yes,2026-11,1021.47,1.7
+apikey_01AGS5K8INV,Invoice matching script,API key,anthropic,Yes,2026-11,210.3,1.7
+apikey_01AGS6H4SEO,SEO page checker,API key,anthropic,Yes,2026-11,158.8,1.7
+apikey_01AGS2P7APP,App review summariser,API key,anthropic,Yes,2026-11,121.89,1.7
+key_AGSchatbotProd01,Customer service chatbot,API key,openai,No,2026-11,1840.0,1.7
+key_AGSrostering02,Roster planner,API key,openai,Yes,2026-11,195.0,1.7
+key_AGSemailtriage3,Email triage helper,API key,openai,Yes,2026-11,153.0,1.7
+Microsoft 365 Copilot,Microsoft 365 Copilot,Seat tool,,Not tracked,2026-11,,1.7
+Codex,Codex,Seat tool,,Not tracked,2026-11,,1.7
+Cursor,Cursor,Seat tool,,Not tracked,2026-11,,1.7
+GitHub Copilot,GitHub Copilot,Seat tool,,Not tracked,2026-11,,1.7
+Kiro,Kiro,Seat tool,,Not tracked,2026-11,,1.7
+Rovo,Rovo,Seat tool,,Not tracked,2026-11,,1.7

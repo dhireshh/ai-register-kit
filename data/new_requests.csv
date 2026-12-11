@@ -1,0 +1,4 @@
+request_id,submitted_on,tool_name,vendor,purpose,owner_team,business_owner,cost_nzd_month,data_in,personal_info,sensitive_info,output_audience,decisions_about_people,vendor_data_location,vendor_trains
+NR-01,2026-11-24,Gamma,Gamma,Builds slide decks for the monthly trading update,Marketing,Daisy Larchmont,34,Store-level sales totals and product photos,No,No,Staff only,No,United States,No
+NR-02,2026-11-26,Absence insights,Kereru Workforce Analytics (fictional vendor),Flags staff whose sick leave patterns suggest absence risk so managers can follow up,Warehouse and dispatch,Liam Birchfield,450,"Sick leave dates and reasons, staff names",Yes,Yes,Staff only,Yes,Australia,Not sure
+NR-03,2026-11-28,Claude for product copy,Anthropic,Drafts online store product descriptions from supplier spec sheets,Marketing,Isla Rimuview,60,Supplier product data,No,No,Customers or the public,No,United States,No

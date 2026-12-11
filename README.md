@@ -2,6 +2,10 @@
 
 *Fictional company. Synthetic data.*
 
+Part 2 of a series of open tools on getting a return from AI spend. 
+It builds on part 1, the [AI spend lens](https://github.com/dhireshh/ai-spend-lens): part 1 finds AI spend nobody owns, this kit gives every AI tool an owner.
+[About the series](https://github.com/dhireshh).
+
 [View the live dashboard](https://dhireshh.github.io/ai-register-kit/dashboard.html) · [Board summary PDF](docs/board_summary.pdf)
 
 **What this shows.** One page where a finance manager or CFO can see which AI tools the company uses, which team owns each one, how risky each is, and when it is next reviewed. It also shows how a new AI tool request comes in, gets a risk level, and goes to the right approver.

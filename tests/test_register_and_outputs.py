@@ -118,3 +118,13 @@ def test_no_em_dashes_anywhere(built):
 def test_docs_copies_match_output(built):
     for f in ("dashboard.html", "register_actions.csv", "intake_results.csv"):
         assert (ROOT / "docs" / f).read_text() == (built / f).read_text()
+
+
+def test_gaps_line_states_open_gaps(built):
+    from register.summary import gaps_line
+    s = build(load.register(), spend_link.link([], LINES), [])
+    line = gaps_line(s)
+    assert line == "Unowned spend is closed, but 2 tools are in use without approval (both High risk) and 4 reviews are overdue."
+    assert line in (built / "dashboard.html").read_text()
+    from pypdf import PdfReader
+    assert "2 tools are in use without approval" in PdfReader(str(built / "board_summary.pdf")).pages[0].extract_text()

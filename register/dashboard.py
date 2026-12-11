@@ -3,7 +3,7 @@
 from html import escape
 
 from register import COMPANY, LABEL
-from register.summary import Summary, month_name, nice_date, nzd
+from register.summary import Summary, gaps_line, month_name, nice_date, nzd
 
 BUILD1_DASHBOARD = "https://dhireshh.github.io/ai-spend-lens/sample/dashboard.html"
 BUILD1_REPO = "https://github.com/dhireshh/ai-spend-lens"
@@ -72,6 +72,7 @@ admin file. All amounts are NZ dollars a month.</p>
 <section class="card"><h2>1. Unowned AI spend closed</h2>
 <div class="hero">{nzd(L.before_nzd)} <span class="arrow">&rarr;</span> {nzd(L.after_nzd)}</div>
 <p><b>Unowned AI spend: {nzd(L.before_nzd)} a month before the register, {nzd(L.after_nzd)} after.</b></p>
+<p><span class="flag">{e(gaps_line(s))}</span></p>
 <p class="small muted">Before: the {month_label} usage cost of the build 1 spend lines with no named owner ({e(unowned_names)}),
 from build 1's API key list and billing exports, at NZ${L.fx:.2f} per US$1 (build 1's illustrative rate).{check}
 After: the same lines, less those the register now gives a business owner: {e(closed_by) or "none"}.

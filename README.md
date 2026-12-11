@@ -10,7 +10,7 @@
 
 The demo company is Ashby Garden Supplies, a fictional online garden supplies business with 200 staff. The register holds 20 AI tools as at 1 December 2026.
 
-1. **Unowned AI spend: NZ$3,128 a month before the register, NZ$0 after.** Build 1 found November 2026 AI spend with no named owner: the customer service chatbot's API bill (US$1,840 at NZ$1.70 per US$1). The register names a business owner for it in the Customer service team, so nothing is left unowned.
+1. **Unowned AI spend: NZ$3,128 a month before the register, NZ$0 after.** Build 1 found November 2026 AI spend with no named owner: the customer service chatbot's API bill (US$1,840 at NZ$1.70 per US$1). The register names a business owner for it in the Customer service team, so nothing is left unowned. That does not mean the work is finished: unowned spend is closed, but 2 tools are in use without approval (both High risk) and 4 reviews are overdue.
 2. **6 AI tools in use that no invoice would show.** These are free tools, or AI features inside software Ashby already pays for (accounting, design, ecommerce and HR software, a free chatbot and a free writing tool). They cost NZ$0 extra, so a spend review cannot find them. 3 of them take in personal information and 3 are High risk.
 
 Also in the register: 6 High, 7 Medium and 7 Low risk tools; 4 reviews overdue; 2 tools in use still waiting for approval.

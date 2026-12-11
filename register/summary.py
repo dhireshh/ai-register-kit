@@ -51,6 +51,17 @@ def nzd(x: float) -> str:
     return f"NZ${x:,.0f}"
 
 
+def gaps_line(s: "Summary") -> str:
+    """The gaps the register still has open, so 'closed' is never read as 'finished'."""
+    high = sum(1 for x in s.pending if x["tier"] == "High")
+    pending = f"{len(s.pending)} tools are in use without approval"
+    if s.pending and high == len(s.pending):
+        pending += " (both High risk)" if high == 2 else " (all High risk)"
+    elif high:
+        pending += f" ({high} High risk)"
+    return f"Unowned spend is closed, but {pending} and {len(s.overdue)} reviews are overdue."
+
+
 def month_name(month: str) -> str:
     """'2026-11' -> 'November 2026'."""
     return date.fromisoformat(f"{month}-01").strftime("%B %Y")

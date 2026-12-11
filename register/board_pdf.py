@@ -10,7 +10,7 @@ from reportlab.lib.units import mm
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 from register import COMPANY, LABEL
-from register.summary import Summary, month_name, nice_date, nzd
+from register.summary import Summary, gaps_line, month_name, nice_date, nzd
 
 TIER_COLOUR = {"High": colors.HexColor("#b42318"), "Medium": colors.HexColor("#8a5300"), "Low": colors.HexColor("#1e6b3a")}
 
@@ -57,6 +57,7 @@ def render(s: Summary, path: Path) -> None:
                   f"the {escape(unowned_names)}. The register now names a business owner for it in the "
                   f"{escape(', '.join(u['owner_team'] for u in L.unowned if u['owned_now']))} team. "
                   f"{L.matched_lines} of build 1's {L.total_lines} spend lines match a register entry.", body),
+        Paragraph(f"<b>{escape(gaps_line(s))}</b>", body),
         Paragraph("Finding 2: AI tools a spend review cannot see", h2),
         Paragraph(f"{len(s.no_invoice)} AI tools in use that no invoice would show.", big),
         Paragraph(f"These are free tools, or AI features inside software Ashby already pays for, so they cost NZ$0 "

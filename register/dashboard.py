@@ -145,6 +145,9 @@ entry, by API key id or tool name.</p>
 </section>
 <p class="small muted" style="margin-top:20px">{LABEL} {COMPANY} is a fictional company. Every person, vendor answer and
 amount in the register is made up.</p>
-<p class="small muted">Code: <a href="https://github.com/dhireshh/ai-register-kit">github.com/dhireshh/ai-register-kit</a>. Part 2 of a series: <a href="https://github.com/dhireshh">github.com/dhireshh</a>.</p>
-</main></body></html>""")
+</main>
+<footer class="small muted" style="max-width:1100px;margin:0 auto;padding:12px 20px 32px;border-top:1px solid var(--line)">
+Code for this dashboard: <a href="https://github.com/dhireshh/ai-register-kit" target="_blank" rel="noopener">github.com/dhireshh/ai-register-kit</a>
+&middot; Part 2 of a series. See all builds: <a href="https://github.com/dhireshh" target="_blank" rel="noopener">github.com/dhireshh</a>
+</footer></body></html>""")
     return "\n".join(parts)

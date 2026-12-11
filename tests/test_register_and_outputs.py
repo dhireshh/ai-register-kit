@@ -128,3 +128,13 @@ def test_gaps_line_states_open_gaps(built):
     assert line in (built / "dashboard.html").read_text()
     from pypdf import PdfReader
     assert "2 tools are in use without approval" in PdfReader(str(built / "board_summary.pdf")).pages[0].extract_text()
+
+
+def test_dashboard_footer_links_to_code_and_series(built):
+    page = (built / "dashboard.html").read_text()
+    footer = page[page.index("<footer"):page.index("</footer>")]
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", footer)).replace("&middot;", "·").strip()
+    assert text == ("Code for this dashboard: github.com/dhireshh/ai-register-kit · Part 2 of a series. "
+                    "See all builds: github.com/dhireshh")
+    assert '<a href="https://github.com/dhireshh/ai-register-kit" target="_blank" rel="noopener">' in footer
+    assert '<a href="https://github.com/dhireshh" target="_blank" rel="noopener">' in footer
